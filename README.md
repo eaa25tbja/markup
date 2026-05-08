@@ -16,9 +16,9 @@ const fruits = ["Apple", "Banana", "Orange"];
 for (let i = 0; i < fruits.length; i++) {
   console.log(fruits[i]);
 }
+```
 
 ## HTML eksempel – navigation med 3 links
-```
 
 ```html
 <nav>
@@ -29,3 +29,7 @@ for (let i = 0; i < fruits.length; i++) {
   </ul>
 </nav>
 ```
+
+# Billede med en kat
+
+![Her er en kat.](/kat.jpg "Her er en sød kat.")
