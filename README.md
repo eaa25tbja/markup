@@ -33,3 +33,7 @@ for (let i = 0; i < fruits.length; i++) {
 # Billede med en kat
 
 ![Her er en kat.](/kat.jpg "Her er en sød kat.")
+
+# Quote
+
+_"Her er et quote af en kendt person"_
